@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Основы информационной безопасности</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Основы информационной безопасности</h1>
+        <p>Интерактивный образовательный ресурс</p>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>Почему это важно?</h2>
+            <p>Человеческий фактор остается главной причиной утечек данных. Использование простых паролей, игнорирование двухфакторной аутентификации и незнание правил фишинга ставят под угрозу вашу цифровую личность.</p>
+        </section>
+
+        <section class="card" id="quiz-section">
+            <h2>Проверь свои знания: Комплексный тест</h2>
+            
+            <div id="quiz-container">
+                <div id="progress-bar">Вопрос <span id="current-step">1</span> из 10</div>
+                
+                <div id="question-text">Загрузка вопроса...</div>
+                
+                <div id="options-block"></div>
+                
+                <div id="feedback" class="hidden"></div>
+                <button id="next-btn" class="hidden">Следующий вопрос</button>
+            </div>
+
+            <div id="result-container" class="hidden">
+                <h3>Тест завершен!</h3>
+                <p id="result-text"></p>
+                <p id="result-verdict"></p>
+                <button onclick="restartQuiz()">Пройти заново</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
